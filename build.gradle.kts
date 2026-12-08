@@ -11,7 +11,7 @@ plugins {
   `java-gradle-plugin`
   kotlin("jvm") version "2.4.21"
   id("com.vanniktech.maven.publish") version "0.37.0"
-  id("org.jetbrains.dokka") version "2.3.0"
+  id("org.jetbrains.dokka") version "2.3.1"
   id("me.tylerbwong.gradle.metalava") version "0.5.1"
   id("com.diffplug.spotless") version "8.11.0"
 }
